@@ -1,1 +1,1 @@
-![boardErd2](https://github.com/hyeongsi/account-management-mybatis/assets/71202869/09ca7327-1b29-4f8b-8036-fd7df5d2af8e)
+![boardErd3](https://github.com/hyeongsi/account-management-mybatis/assets/71202869/fffc31ec-a220-412a-86e4-7a2932a3eaba)
