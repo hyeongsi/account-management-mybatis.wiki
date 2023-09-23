@@ -1,1 +1,1 @@
-<img src="https://github.com/hyeongsi/account-management-mybatis/assets/71202869/835818b5-6add-401a-a2b0-1a17f68927e5" />
+![erd](https://user-images.githubusercontent.com/71202869/270110140-4af8079a-4bac-449e-b2dd-3c9c0f912ca3.PNG)
